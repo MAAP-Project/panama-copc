@@ -27,7 +27,7 @@ dependencies = [
     "s3fs", 
     "requests",
     "pdal",
-    "pyproj==3.5.0"
+    "pyproj"
 ]
 
 [project.optional-dependencies]
