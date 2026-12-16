@@ -14,11 +14,24 @@ Runs CI in the docker dev container.
 }
 
 if [ "${BASH_SOURCE[0]}" = "${0}" ]; then
-    docker build $PULL \
-        -t stactools-packages/panama-copc:dev \
-        -f docker/Dockerfile \
-        --target dev-builder \
-        .
+    for attempt in 1 2 3; do
+        if docker build $PULL \
+            -t stactools-packages/panama-copc:dev \
+            -f docker/Dockerfile \
+            --target dev-builder \
+            .; then
+            break
+        fi
+
+        if [ "$attempt" = "3" ]; then
+            echo "Docker build failed after 3 attempts." >&2
+            exit 1
+        fi
+
+        echo "Docker build failed (attempt $attempt); retrying in 15 seconds..." >&2
+        sleep 15
+    done
+
     docker run --rm \
         --entrypoint scripts/cibuild \
         stactools-packages/panama-copc:dev

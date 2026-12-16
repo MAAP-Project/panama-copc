@@ -1,4 +1,4 @@
-FROM anaconda/miniconda:26.3.2 as base
+FROM anaconda/miniconda:26.3.2@sha256:ffb09b25d6ba331b18f0a87f5b2f0fc1b6e661f99f765e4c2d7f61e015df0efd as base
 
 COPY environment.yml ./
 RUN conda tos accept --override-channels --channel https://repo.anaconda.com/pkgs/main && \

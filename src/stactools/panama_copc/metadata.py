@@ -20,6 +20,7 @@ def convert_to_copc(las_filename: str, output_location: str) -> str:
 
     import pdal
 
+    os.makedirs(output_location, exist_ok=True)
     base_name, _ = os.path.splitext(path.basename(las_filename))
     copc_filename = f"{base_name}.copc.laz"
 
