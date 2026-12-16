@@ -1,7 +1,7 @@
 {
   "type": "Collection",
   "id": "ALS_Panama_COPC_Unclassified",
-  "stac_version": "1.0.0",
+  "stac_version": "1.1.0",
   "description": "The work, funded by Smithsonian ForestGEO and NASA JPL, consists of the LiDAR survey of an area of 3825.24 hectares in several areas about of the Panama Canal from the south to the Atlantic coast. This survey aims to obtain digital models for the definition of reality terrain and surface and the very dense mapping of vegetation. On LiDAR technology, a Fullwave Form sensor.",
   "links": [
     {
@@ -26,13 +26,13 @@
     },
     {
       "rel": "item",
-      "href": "./230527_163013/230527_163013.json",
-      "type": "application/json"
+      "href": "./230527_131040/230527_131040.json",
+      "type": "application/geo+json"
     }
   ],
   "stac_extensions": [
     "https://stac-extensions.github.io/pointcloud/v1.0.0/schema.json",
-    "https://stac-extensions.github.io/projection/v1.1.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json",
     "https://stac-extensions.github.io/item-assets/v1.0.0/schema.json",
     "https://stac-extensions.github.io/scientific/v1.0.0/schema.json"
   ],

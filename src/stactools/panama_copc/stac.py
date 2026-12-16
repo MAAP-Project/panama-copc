@@ -1,5 +1,6 @@
 from datetime import datetime, timezone
 from os import path
+import re
 
 from pystac import Asset, Collection, Item, MediaType
 from pystac.extensions.item_assets import AssetDefinition, ItemAssetsExtension
@@ -97,21 +98,37 @@ def create_item(source: str, destination: str, copc: bool = False) -> Item:
     Returns:
         Item: STAC Item object
     """
+    original_source = source
     if copc:
-        original_source = source
         source = convert_to_copc(source, destination)
 
     acquisition_area = lambda url: url.rsplit('/', 3)[1][3:]
 
     _metadata = Metadata(source)
+    acquisition_match = re.search(
+        r"(20\d{2})(\d{2})(\d{2})(\d{2})",
+        path.basename(original_source),
+    )
+    if acquisition_match:
+        year, month, day, hour = acquisition_match.groups()
+        start_datetime = datetime(
+            int(year), int(month), int(day), int(hour), 0, 0, tzinfo=timezone.utc
+        )
+        end_datetime = datetime(
+            int(year), int(month), int(day), 23, 59, 59, tzinfo=timezone.utc
+        )
+    else:
+        start_datetime = datetime(2023, 5, 26, 0, 0, 0, tzinfo=timezone.utc)
+        end_datetime = datetime(2023, 5, 27, 23, 59, 59, tzinfo=timezone.utc)
+
     item = Item(
         id=_metadata.id,
         properties={},
         geometry=_metadata.geometry,
         bbox=_metadata.bbox,
         datetime=None,
-        start_datetime=datetime(2023, 5, 26, 0, 0, 0, tzinfo=timezone.utc),
-        end_datetime=datetime(2023, 5, 27, 23, 59, 59, tzinfo=timezone.utc),
+        start_datetime=start_datetime,
+        end_datetime=end_datetime,
         stac_extensions=[],
     )
 
@@ -132,7 +149,7 @@ def create_item(source: str, destination: str, copc: bool = False) -> Item:
         Asset(
             title="PO file",
             media_type=MediaType.TEXT,
-            description="",
+            description="Point Cloud order metadata",
             roles=["metadata"],
             href=f'{source.split(".", 1)[0]}_PO.txt',
         ),
@@ -142,7 +159,7 @@ def create_item(source: str, destination: str, copc: bool = False) -> Item:
         Asset(
             title="stat log file",
             media_type=MediaType.TEXT,
-            description="",
+            description="Point Cloud processing statistics",
             roles=["metadata"],
             href=f'{source.split(".", 1)[0]}_stat.log',
         ),

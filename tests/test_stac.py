@@ -10,8 +10,8 @@ def test_create_collection() -> None:
 
     collection = stac.create_collection()
     collection.set_self_href(None)  # required for validation to pass
-    assert collection.id == "PANAMA_COPC"
-    assert collection.title == "PANAMA COPC"
+    assert collection.id == "ALS_Panama_COPC_Unclassified"
+    assert collection.title == "ALS Panama COPC Unclassified"
     assert collection.extent == c.EXTENT
     collection.validate()
 

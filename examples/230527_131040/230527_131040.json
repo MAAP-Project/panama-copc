@@ -1,0 +1,978 @@
+{
+  "type": "Feature",
+  "stac_version": "1.1.0",
+  "stac_extensions": [
+    "https://stac-extensions.github.io/pointcloud/v1.0.0/schema.json",
+    "https://stac-extensions.github.io/projection/v2.0.0/schema.json"
+  ],
+  "id": "230527_131040",
+  "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          -79.75155778199624,
+          9.1542637908415
+        ],
+        [
+          -79.75108218123567,
+          9.154670238537934
+        ],
+        [
+          -79.7504901726703,
+          9.154464154177944
+        ],
+        [
+          -79.74965822484988,
+          9.155073413951492
+        ],
+        [
+          -79.74906621678402,
+          9.154867327289006
+        ],
+        [
+          -79.74858918539914,
+          9.15568185255296
+        ],
+        [
+          -79.74787934694001,
+          9.155271313809376
+        ],
+        [
+          -79.74550846237952,
+          9.155263112378563
+        ],
+        [
+          -79.74479862904154,
+          9.154852568173236
+        ],
+        [
+          -79.74432302093018,
+          9.1552590058488
+        ],
+        [
+          -79.7437310168289,
+          9.15505291083902
+        ],
+        [
+          -79.74289905809665,
+          9.155662153341726
+        ],
+        [
+          -79.74230705449686,
+          9.155456056029513
+        ],
+        [
+          -79.7418314431037,
+          9.155862489931895
+        ],
+        [
+          -79.7405296120223,
+          9.155245838905362
+        ],
+        [
+          -79.74041322295668,
+          9.154633306700912
+        ],
+        [
+          -79.73970052329486,
+          9.155038913371282
+        ],
+        [
+          -79.73910852323328,
+          9.15483281121103
+        ],
+        [
+          -79.73768311930708,
+          9.155644017273238
+        ],
+        [
+          -79.73519874661835,
+          9.154207057619589
+        ],
+        [
+          -79.7347231302776,
+          9.154613481349825
+        ],
+        [
+          -79.7347159143602,
+          9.156653877102098
+        ],
+        [
+          -79.73518864811743,
+          9.157063612197827
+        ],
+        [
+          -79.7350578357926,
+          9.160531870900464
+        ],
+        [
+          -79.7357676657284,
+          9.160942434088179
+        ],
+        [
+          -79.73588404720954,
+          9.161554966781802
+        ],
+        [
+          -79.73730371492091,
+          9.162376089495542
+        ],
+        [
+          -79.73825208433594,
+          9.162379395944946
+        ],
+        [
+          -79.73967751621483,
+          9.161568191381756
+        ],
+        [
+          -79.73979390462549,
+          9.162180723728651
+        ],
+        [
+          -79.74121358570198,
+          9.163001832623458
+        ],
+        [
+          -79.74192630115722,
+          9.162596225053198
+        ],
+        [
+          -79.74287323782362,
+          9.163007599750058
+        ],
+        [
+          -79.74370521538688,
+          9.162398359848524
+        ],
+        [
+          -79.7446535872046,
+          9.162401649539456
+        ],
+        [
+          -79.74583618918558,
+          9.163221919644759
+        ],
+        [
+          -79.74642963889072,
+          9.163019932273402
+        ],
+        [
+          -79.74725732136606,
+          9.163634926267312
+        ],
+        [
+          -79.74820569775909,
+          9.163638207093475
+        ],
+        [
+          -79.74903766950831,
+          9.163028953932674
+        ],
+        [
+          -79.74962969042913,
+          9.163235042355293
+        ],
+        [
+          -79.74975037823255,
+          9.16262332977211
+        ],
+        [
+          -79.75034239908182,
+          9.162829416998578
+        ],
+        [
+          -79.75117436578326,
+          9.162220158161324
+        ],
+        [
+          -79.75212273984783,
+          9.162223428226424
+        ],
+        [
+          -79.7525940792053,
+          9.163041225934439
+        ],
+        [
+          -79.75366313713653,
+          9.162432777775356
+        ],
+        [
+          -79.75437299687665,
+          9.162843307804875
+        ],
+        [
+          -79.75496644299123,
+          9.162641305702723
+        ],
+        [
+          -79.75543921053435,
+          9.163051018395894
+        ],
+        [
+          -79.75816650649487,
+          9.162856340536884
+        ],
+        [
+          -79.75830843264599,
+          9.15612338160167
+        ],
+        [
+          -79.7578370862042,
+          9.155305590503271
+        ],
+        [
+          -79.75724507125581,
+          9.155099516532344
+        ],
+        [
+          -79.7567694747112,
+          9.155505972390964
+        ],
+        [
+          -79.7558211167728,
+          9.155502716863174
+        ],
+        [
+          -79.7542835878034,
+          9.154477215744034
+        ],
+        [
+          -79.75333381168772,
+          9.15488203617071
+        ],
+        [
+          -79.75286105646727,
+          9.154472322307873
+        ],
+        [
+          -79.7522676238098,
+          9.154674322695433
+        ],
+        [
+          -79.75155778199624,
+          9.1542637908415
+        ]
+      ]
+    ]
+  },
+  "bbox": [
+    -79.75818009,
+    9.154526849,
+    33.35,
+    -79.73499699,
+    9.163354923,
+    184.26
+  ],
+  "properties": {
+    "start_datetime": "2023-05-26T00:00:00Z",
+    "end_datetime": "2023-05-27T23:59:59Z",
+    "acquisition_area": "Gamboa_Pipeline",
+    "pc:density": 0.177141928,
+    "pc:schemas": [
+      {
+        "name": "X",
+        "size": 8,
+        "type": "floating"
+      },
+      {
+        "name": "Y",
+        "size": 8,
+        "type": "floating"
+      },
+      {
+        "name": "Z",
+        "size": 8,
+        "type": "floating"
+      },
+      {
+        "name": "Intensity",
+        "size": 2,
+        "type": "unsigned"
+      },
+      {
+        "name": "ReturnNumber",
+        "size": 1,
+        "type": "unsigned"
+      },
+      {
+        "name": "NumberOfReturns",
+        "size": 1,
+        "type": "unsigned"
+      },
+      {
+        "name": "ScanDirectionFlag",
+        "size": 1,
+        "type": "unsigned"
+      },
+      {
+        "name": "EdgeOfFlightLine",
+        "size": 1,
+        "type": "unsigned"
+      },
+      {
+        "name": "Classification",
+        "size": 1,
+        "type": "unsigned"
+      },
+      {
+        "name": "Synthetic",
+        "size": 1,
+        "type": "unsigned"
+      },
+      {
+        "name": "KeyPoint",
+        "size": 1,
+        "type": "unsigned"
+      },
+      {
+        "name": "Withheld",
+        "size": 1,
+        "type": "unsigned"
+      },
+      {
+        "name": "Overlap",
+        "size": 1,
+        "type": "unsigned"
+      },
+      {
+        "name": "ScanAngleRank",
+        "size": 4,
+        "type": "floating"
+      },
+      {
+        "name": "UserData",
+        "size": 1,
+        "type": "unsigned"
+      },
+      {
+        "name": "PointSourceId",
+        "size": 2,
+        "type": "unsigned"
+      },
+      {
+        "name": "GpsTime",
+        "size": 8,
+        "type": "floating"
+      },
+      {
+        "name": "ScanChannel",
+        "size": 1,
+        "type": "unsigned"
+      }
+    ],
+    "pc:statistics": [
+      {
+        "name": "X",
+        "position": 0,
+        "average": 637839.4786,
+        "count": 36051414,
+        "maximum": 638989.41,
+        "minimum": 636445.14,
+        "stddev": 698.3473786,
+        "variance": 487689.0612
+      },
+      {
+        "name": "Y",
+        "position": 1,
+        "average": 1012654.702,
+        "count": 36051414,
+        "maximum": 1013147.83,
+        "minimum": 1012180.44,
+        "stddev": 190.0275336,
+        "variance": 36110.46352
+      },
+      {
+        "name": "Z",
+        "position": 2,
+        "average": 78.50265943,
+        "count": 36051414,
+        "maximum": 184.26,
+        "minimum": 33.35,
+        "stddev": 21.99244044,
+        "variance": 483.6674365
+      },
+      {
+        "name": "Intensity",
+        "position": 3,
+        "average": 29.91367004,
+        "count": 36051414,
+        "maximum": 257,
+        "minimum": 0,
+        "stddev": 18.76909128,
+        "variance": 352.2787877
+      },
+      {
+        "name": "ReturnNumber",
+        "position": 4,
+        "average": 1.718785122,
+        "count": 36051414,
+        "maximum": 10,
+        "minimum": 1,
+        "stddev": 0.8985616204,
+        "variance": 0.8074129857
+      },
+      {
+        "name": "NumberOfReturns",
+        "position": 5,
+        "average": 2.439050463,
+        "count": 36051414,
+        "maximum": 10,
+        "minimum": 1,
+        "stddev": 1.089990359,
+        "variance": 1.188078982
+      },
+      {
+        "name": "ScanDirectionFlag",
+        "position": 6,
+        "average": 0,
+        "count": 36051414,
+        "maximum": 0,
+        "minimum": 0,
+        "stddev": 0,
+        "variance": 0
+      },
+      {
+        "name": "EdgeOfFlightLine",
+        "position": 7,
+        "average": 0.0002365787927,
+        "count": 36051414,
+        "maximum": 1,
+        "minimum": 0,
+        "stddev": 0.01537929874,
+        "variance": 0.0002365228298
+      },
+      {
+        "name": "Classification",
+        "position": 8,
+        "average": 4.896036061,
+        "count": 36051414,
+        "maximum": 7,
+        "minimum": 1,
+        "stddev": 0.5771721334,
+        "variance": 0.3331276716
+      },
+      {
+        "name": "ScanAngleRank",
+        "position": 9,
+        "average": 2.011787741,
+        "count": 36051414,
+        "maximum": 36.70199966,
+        "minimum": -34.79999924,
+        "stddev": 16.19713155,
+        "variance": 262.3470705
+      },
+      {
+        "name": "UserData",
+        "position": 10,
+        "average": 170.2830065,
+        "count": 36051414,
+        "maximum": 255,
+        "minimum": 0,
+        "stddev": 79.0557702,
+        "variance": 6249.814802
+      },
+      {
+        "name": "PointSourceId",
+        "position": 11,
+        "average": 2,
+        "count": 36051414,
+        "maximum": 2,
+        "minimum": 2,
+        "stddev": 0,
+        "variance": 0
+      },
+      {
+        "name": "GpsTime",
+        "position": 12,
+        "average": 369228278.1,
+        "count": 36051414,
+        "maximum": 369228320.5,
+        "minimum": 369228241.9,
+        "stddev": 22.83171196,
+        "variance": 521.2870708
+      },
+      {
+        "name": "ScanChannel",
+        "position": 13,
+        "average": 0,
+        "count": 36051414,
+        "maximum": 0,
+        "minimum": 0,
+        "stddev": 0,
+        "variance": 0
+      },
+      {
+        "name": "Synthetic",
+        "position": 14,
+        "average": 0,
+        "count": 36051414,
+        "maximum": 0,
+        "minimum": 0,
+        "stddev": 0,
+        "variance": 0
+      },
+      {
+        "name": "KeyPoint",
+        "position": 15,
+        "average": 0,
+        "count": 36051414,
+        "maximum": 0,
+        "minimum": 0,
+        "stddev": 0,
+        "variance": 0
+      },
+      {
+        "name": "Withheld",
+        "position": 16,
+        "average": 0.002919192018,
+        "count": 36051414,
+        "maximum": 1,
+        "minimum": 0,
+        "stddev": 0.05395062944,
+        "variance": 0.002910670417
+      },
+      {
+        "name": "Overlap",
+        "position": 17,
+        "average": 0,
+        "count": 36051414,
+        "maximum": 0,
+        "minimum": 0,
+        "stddev": 0,
+        "variance": 0
+      }
+    ],
+    "pc:encoding": "LASzip",
+    "pc:count": 36051414,
+    "pc:type": "lidar",
+    "proj:projjson": {
+      "type": "ProjectedCRS",
+      "name": "WGS 84 / WGS 84 / UTM 17N",
+      "base_crs": {
+        "type": "GeographicCRS",
+        "name": "WGS 84",
+        "datum": {
+          "type": "GeodeticReferenceFrame",
+          "name": "World Geodetic System 1984",
+          "ellipsoid": {
+            "name": "WGS 84",
+            "semi_major_axis": 6378137,
+            "inverse_flattening": 298.257223563
+          }
+        },
+        "coordinate_system": {
+          "subtype": "ellipsoidal",
+          "axis": [
+            {
+              "name": "Geodetic latitude",
+              "abbreviation": "Lat",
+              "direction": "north",
+              "unit": "degree"
+            },
+            {
+              "name": "Geodetic longitude",
+              "abbreviation": "Lon",
+              "direction": "east",
+              "unit": "degree"
+            }
+          ]
+        },
+        "id": {
+          "authority": "EPSG",
+          "code": 4326
+        }
+      },
+      "conversion": {
+        "name": "UTM zone 17N",
+        "method": {
+          "name": "Transverse Mercator",
+          "id": {
+            "authority": "EPSG",
+            "code": 9807
+          }
+        },
+        "parameters": [
+          {
+            "name": "Latitude of natural origin",
+            "value": 0,
+            "unit": "degree",
+            "id": {
+              "authority": "EPSG",
+              "code": 8801
+            }
+          },
+          {
+            "name": "Longitude of natural origin",
+            "value": -81,
+            "unit": "degree",
+            "id": {
+              "authority": "EPSG",
+              "code": 8802
+            }
+          },
+          {
+            "name": "Scale factor at natural origin",
+            "value": 0.9996,
+            "unit": "unity",
+            "id": {
+              "authority": "EPSG",
+              "code": 8805
+            }
+          },
+          {
+            "name": "False easting",
+            "value": 500000,
+            "unit": "metre",
+            "id": {
+              "authority": "EPSG",
+              "code": 8806
+            }
+          },
+          {
+            "name": "False northing",
+            "value": 0,
+            "unit": "metre",
+            "id": {
+              "authority": "EPSG",
+              "code": 8807
+            }
+          }
+        ]
+      },
+      "coordinate_system": {
+        "subtype": "Cartesian",
+        "axis": [
+          {
+            "name": "Easting",
+            "abbreviation": "E",
+            "direction": "east",
+            "unit": "metre"
+          },
+          {
+            "name": "Northing",
+            "abbreviation": "N",
+            "direction": "north",
+            "unit": "metre"
+          }
+        ]
+      },
+      "id": {
+        "authority": "EPSG",
+        "code": 32617
+      }
+    },
+    "proj:bbox": [
+      636445.14,
+      1012180.44,
+      33.35,
+      638989.41,
+      1013147.83,
+      184.26
+    ],
+    "proj:geometry": {
+      "type": "Polygon",
+      "coordinates": [
+        [
+          [
+            637173.00858552,
+            1012145.01031182
+          ],
+          [
+            637225.11739261,
+            1012190.13786253
+          ],
+          [
+            637290.25340147,
+            1012167.57408718
+          ],
+          [
+            637381.44381388,
+            1012235.26541325
+          ],
+          [
+            637446.57982274,
+            1012212.70163789
+          ],
+          [
+            637498.68862983,
+            1012302.95673931
+          ],
+          [
+            637576.85184047,
+            1012257.8291886
+          ],
+          [
+            637837.39587592,
+            1012257.8291886
+          ],
+          [
+            637915.55908655,
+            1012212.70163789
+          ],
+          [
+            637967.66789365,
+            1012257.8291886
+          ],
+          [
+            638032.80390251,
+            1012235.26541325
+          ],
+          [
+            638123.99431492,
+            1012302.95673931
+          ],
+          [
+            638189.13032378,
+            1012280.39296396
+          ],
+          [
+            638241.23913087,
+            1012325.52051467
+          ],
+          [
+            638384.53835037,
+            1012257.8291886
+          ],
+          [
+            638397.56555214,
+            1012190.13786253
+          ],
+          [
+            638475.72876278,
+            1012235.26541325
+          ],
+          [
+            638540.86477164,
+            1012212.70163789
+          ],
+          [
+            638697.19119291,
+            1012302.95673931
+          ],
+          [
+            638970.76243013,
+            1012145.01031182
+          ],
+          [
+            639022.87123722,
+            1012190.13786253
+          ],
+          [
+            639022.87123722,
+            1012415.7756161
+          ],
+          [
+            638970.76243013,
+            1012460.90316681
+          ],
+          [
+            638983.78963191,
+            1012844.48734786
+          ],
+          [
+            638905.62642127,
+            1012889.61489858
+          ],
+          [
+            638892.5992195,
+            1012957.30622464
+          ],
+          [
+            638736.27279823,
+            1013047.56132607
+          ],
+          [
+            638632.05518405,
+            1013047.56132607
+          ],
+          [
+            638475.72876278,
+            1012957.30622464
+          ],
+          [
+            638462.701561,
+            1013024.99755071
+          ],
+          [
+            638306.37513973,
+            1013115.25265214
+          ],
+          [
+            638228.2119291,
+            1013070.12510142
+          ],
+          [
+            638123.99431492,
+            1013115.25265214
+          ],
+          [
+            638032.80390251,
+            1013047.56132607
+          ],
+          [
+            637928.58628833,
+            1013047.56132607
+          ],
+          [
+            637798.3142706,
+            1013137.81642749
+          ],
+          [
+            637733.17826174,
+            1013115.25265214
+          ],
+          [
+            637641.98784933,
+            1013182.94397821
+          ],
+          [
+            637537.77023515,
+            1013182.94397821
+          ],
+          [
+            637446.57982274,
+            1013115.25265214
+          ],
+          [
+            637381.44381388,
+            1013137.81642749
+          ],
+          [
+            637368.41661211,
+            1013070.12510142
+          ],
+          [
+            637303.28060324,
+            1013092.68887678
+          ],
+          [
+            637212.09019084,
+            1013024.99755071
+          ],
+          [
+            637107.87257665,
+            1013024.99755071
+          ],
+          [
+            637055.76376956,
+            1013115.25265214
+          ],
+          [
+            636938.51895361,
+            1013047.56132607
+          ],
+          [
+            636860.35574298,
+            1013092.68887678
+          ],
+          [
+            636795.21973411,
+            1013070.12510142
+          ],
+          [
+            636743.11092702,
+            1013115.25265214
+          ],
+          [
+            636443.48528625,
+            1013092.68887678
+          ],
+          [
+            636430.45808448,
+            1012348.08429003
+          ],
+          [
+            636482.56689157,
+            1012257.8291886
+          ],
+          [
+            636547.70290043,
+            1012235.26541325
+          ],
+          [
+            636599.81170752,
+            1012280.39296396
+          ],
+          [
+            636704.0293217,
+            1012280.39296396
+          ],
+          [
+            636873.38294475,
+            1012167.57408718
+          ],
+          [
+            636977.60055893,
+            1012212.70163789
+          ],
+          [
+            637029.70936602,
+            1012167.57408718
+          ],
+          [
+            637094.84537488,
+            1012190.13786253
+          ],
+          [
+            637173.00858552,
+            1012145.01031182
+          ]
+        ]
+      ]
+    },
+    "proj:wkt2": "PROJCRS[\"WGS 84 / WGS 84 / UTM 17N\",BASEGEOGCRS[\"WGS 84\",DATUM[\"World Geodetic System 1984\",ELLIPSOID[\"WGS 84\",6378137,298.257223563,LENGTHUNIT[\"metre\",1]]],PRIMEM[\"Greenwich\",0,ANGLEUNIT[\"degree\",0.0174532925199433]],ID[\"EPSG\",4326]],CONVERSION[\"UTM zone 17N\",METHOD[\"Transverse Mercator\",ID[\"EPSG\",9807]],PARAMETER[\"Latitude of natural origin\",0,ANGLEUNIT[\"degree\",0.0174532925199433],ID[\"EPSG\",8801]],PARAMETER[\"Longitude of natural origin\",-81,ANGLEUNIT[\"degree\",0.0174532925199433],ID[\"EPSG\",8802]],PARAMETER[\"Scale factor at natural origin\",0.9996,SCALEUNIT[\"unity\",1],ID[\"EPSG\",8805]],PARAMETER[\"False easting\",500000,LENGTHUNIT[\"metre\",1],ID[\"EPSG\",8806]],PARAMETER[\"False northing\",0,LENGTHUNIT[\"metre\",1],ID[\"EPSG\",8807]]],CS[Cartesian,2],AXIS[\"(E)\",east,ORDER[1],LENGTHUNIT[\"metre\",1]],AXIS[\"(N)\",north,ORDER[2],LENGTHUNIT[\"metre\",1]],ID[\"EPSG\",32617]]",
+    "datetime": null
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../collection.json",
+      "type": "application/json",
+      "title": "ALS Panama COPC Unclassified"
+    },
+    {
+      "rel": "collection",
+      "href": "../collection.json",
+      "type": "application/json",
+      "title": "ALS Panama COPC Unclassified"
+    },
+    {
+      "rel": "parent",
+      "href": "../collection.json",
+      "type": "application/json",
+      "title": "ALS Panama COPC Unclassified"
+    }
+  ],
+  "assets": {
+    "copc.laz": {
+      "href": "./230527_131040.copc.laz",
+      "type": "application/vnd.laszip+copc",
+      "title": "COPC LAZ file",
+      "description": "Cloud Optimized Point Cloud (COPC)",
+      "roles": [
+        "data"
+      ]
+    },
+    "PO.txt": {
+      "href": "./230527_131040_PO.txt",
+      "type": "text/plain",
+      "title": "PO file",
+      "description": "Point Cloud order metadata",
+      "roles": [
+        "metadata"
+      ]
+    },
+    "stat.log": {
+      "href": "./230527_131040_stat.log",
+      "type": "text/plain",
+      "title": "stat log file",
+      "description": "Point Cloud processing statistics",
+      "roles": [
+        "metadata"
+      ]
+    }
+  },
+  "collection": "ALS_Panama_COPC_Unclassified"
+}

@@ -1,30 +1,31 @@
-FROM continuumio/miniconda3:24.1.2-0 as base
+FROM anaconda/miniconda:26.3.2 as base
 
 COPY environment.yml ./
-RUN conda update conda && \
+RUN conda tos accept --override-channels --channel https://repo.anaconda.com/pkgs/main && \
+    conda tos accept --override-channels --channel https://repo.anaconda.com/pkgs/r && \
     conda env update -f environment.yml -n base && \
     conda clean -af
 
 
 FROM base as dependencies
 
-ENV PATH="/opt/conda/bin:$PATH"
+ENV PATH="/opt/miniconda3/bin:$PATH"
 WORKDIR /opt/stactools-panama-copc
-COPY --from=base /opt/conda /opt/conda
+COPY --from=base /opt/miniconda3 /opt/miniconda3
 COPY pyproject.toml ./
 COPY src/stactools/panama_copc/__init__.py src/stactools/panama_copc/
 RUN apt-get -y -q update \
-    && apt-get -y -q install build-essential \
+    && apt-get -y -q install build-essential git \
     && rm -rf /var/lib/apt/lists/
 RUN pip install .
-RUN rm -r /opt/conda/lib/python3.11/site-packages/stactools/panama_copc
+RUN python -c "import shutil, site, pathlib; [shutil.rmtree(path) for root in site.getsitepackages() for path in pathlib.Path(root).glob('stactools/panama_copc')]"
 
 
 FROM dependencies as builder
 
-ENV PATH="/opt/conda/bin:$PATH"
+ENV PATH="/opt/miniconda3/bin:$PATH"
 WORKDIR /opt/stactools-panama-copc
-COPY --from=base /opt/conda /opt/conda
+COPY --from=base /opt/miniconda3 /opt/miniconda3
 COPY pyproject.toml ./
 COPY src ./src
 RUN pip install -U pip \
@@ -36,9 +37,9 @@ CMD [ "stac", "panamacopc" ]
 
 FROM dependencies as dev-dependencies
 
-ENV PATH="/opt/conda/bin:$PATH"
+ENV PATH="/opt/miniconda3/bin:$PATH"
 WORKDIR /opt/stactools-panama-copc
-COPY --from=base /opt/conda /opt/conda
+COPY --from=base /opt/miniconda3 /opt/miniconda3
 COPY pyproject.toml .
 RUN pip install -e '.[dev]' \
     && git init
@@ -46,8 +47,8 @@ RUN pip install -e '.[dev]' \
 
 FROM dev-dependencies as dev-builder
 
-ENV PATH="/opt/conda/bin:$PATH"
+ENV PATH="/opt/miniconda3/bin:$PATH"
 WORKDIR /opt/stactools-panama-copc
-COPY --from=base /opt/conda /opt/conda
+COPY --from=base /opt/miniconda3 /opt/miniconda3
 COPY . .
 CMD [ "stac", "panamacopc" ]
