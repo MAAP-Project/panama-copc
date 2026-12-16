@@ -12,10 +12,7 @@ examples = root / "examples"
 collection = stactools.panama_copc.stac.create_collection()
 item = stactools.panama_copc.stac.create_item(
     source="https://smithsonian.dataone.org/datasets/ALS_Panama_2023/02_Gamboa_Pipeline/02_LAZ_Unclassified/230527_131040.laz",
-    destination=str(
-        examples
-        / "230527_131040"
-    ),
+    destination=str(examples / "230527_131040"),
     copc=True,
 )
 collection.add_item(item)

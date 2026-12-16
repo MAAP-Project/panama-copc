@@ -1,6 +1,6 @@
+import re
 from datetime import datetime, timezone
 from os import path
-import re
 
 from pystac import Asset, Collection, Item, MediaType
 from pystac.extensions.item_assets import AssetDefinition, ItemAssetsExtension
@@ -41,7 +41,7 @@ def create_collection() -> Collection:
         ],
         keywords=c.KEYWORDS,
         license="CC-BY-4.0",
-        providers=c.PROVIDERS
+        providers=c.PROVIDERS,
     )
 
     scientific_extension = CollectionScientificExtension.ext(
@@ -102,7 +102,8 @@ def create_item(source: str, destination: str, copc: bool = False) -> Item:
     if copc:
         source = convert_to_copc(source, destination)
 
-    acquisition_area = lambda url: url.rsplit('/', 3)[1][3:]
+    def acquisition_area(url: str) -> str:
+        return url.rsplit("/", 3)[1][3:]
 
     _metadata = Metadata(source)
     acquisition_match = re.search(
